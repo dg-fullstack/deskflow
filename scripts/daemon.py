@@ -23,6 +23,8 @@ import os, sys, argparse
 import lib.windows as windows
 import lib.colors as colors
 
+import utils.transport
+import utils.session
 DEFAULT_SERVICE_ID = "deskflow"
 DEFAULT_BIN_NAME = "deskflow-daemon"
 DEFAULT_SOURCE_DIR = os.path.join("build", "temp", "bin")
