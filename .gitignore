@@ -18,10 +18,8 @@ Brewfile.lock.json
 
 # typical developer-created files
 deskflow-config.toml
-.vscode
 .DS_Store
 *.code-workspace
-.env*
 /scripts/*.egg-info
 /*.user
 *.ui.autosave
@@ -35,3 +33,9 @@ CMakeCache.txt
 CMakeUserPresets.json
 CMakeFiles/*
 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
